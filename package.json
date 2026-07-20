@@ -1,0 +1,70 @@
+{
+  "name": "freya-mcp-server",
+  "version": "2.9.1",
+  "description": "High-autonomy MCP server for filesystem, terminal, browser, Windows and reverse-engineering workflows.",
+  "type": "module",
+  "private": false,
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/artemij5566-hub/freya-mcp-server.git"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "ai-agent",
+    "agent-toolkit",
+    "windows-automation",
+    "reverse-engineering",
+    "filesystem",
+    "lsp",
+    "llm-tools"
+  ],
+  "main": "dist/index.v2.js",
+  "allowScripts": {
+    "ws": true,
+    "@types/ws": true,
+    "@biomejs/biome": true,
+    "esbuild": true,
+    "sharp": true
+  },
+  "scripts": {
+    "start": "tsx src/index.v2.ts",
+    "start:http": "tsx src/index.v2.ts --http",
+    "dev": "tsx watch src/index.v2.ts --http",
+    "typecheck": "tsc --noEmit",
+    "build": "node -e \"require('fs').rmSync('dist',{recursive:true,force:true})\" && npm run build:native && tsc -p tsconfig.build.json && node -e \"const f=require('fs');f.mkdirSync('dist/native',{recursive:true});f.cpSync('native/memscan.node','dist/native/memscan.node');f.cpSync('src/dashboard.html','dist/dashboard.html')\"",
+    "build:native": "powershell -File native/build-native.ps1",
+    "test": "node scripts/run-tests.mjs",
+    "lint": "biome check .",
+    "format": "biome format --write .",
+    "check": "npm run typecheck && npm test && npm run lint && npm run build",
+    "audit:runtime": "tsx scripts/audit-runtime.ts",
+    "stress:server": "node scripts/stress-server.mjs",
+    "stress:browser": "node scripts/stress-browser.mjs",
+    "stress:restart": "node scripts/stress-restart.mjs",
+    "stress:toolchains": "node scripts/stress-toolchains.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "@ngrok/ngrok": "^1.4.0",
+    "clipboardy": "^4.0.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "node-addon-api": "^8.9.0",
+    "zod": "^3.23.8"
+  },
+  "optionalDependencies": {
+    "playwright": "^1.48.0"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^1.9.4",
+    "@types/express": "^4.17.21",
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0",
+    "typescript-language-server": "^5.3.0"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}
