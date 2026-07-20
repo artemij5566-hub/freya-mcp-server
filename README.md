@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="usecase.png" alt="Freya MCP Server">
+  <img src="banner.svg" alt="Freya MCP Server" width="100%">
 </p>
 
 # Freya MCP Server

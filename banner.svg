@@ -1,0 +1,55 @@
+<svg width="1280" height="640" viewBox="0 0 1280 640" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f0f1a"/>
+      <stop offset="100%" style="stop-color:#1a1a2e"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#00d4aa"/>
+      <stop offset="100%" style="stop-color:#00a8ff"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="640" fill="url(#bg)"/>
+
+  <circle cx="120" cy="80" r="160" fill="#00d4aa" opacity="0.03"/>
+  <circle cx="1160" cy="560" r="200" fill="#00a8ff" opacity="0.03"/>
+
+  <text x="80" y="140" font-family="SF Mono, Consolas, monospace" font-size="28" font-weight="bold" fill="#00d4aa">$ freya-mcp-server</text>
+
+  <text x="80" y="200" font-family="SF Mono, Consolas, monospace" font-size="64" font-weight="bold" fill="#ffffff">Freya MCP Server</text>
+
+  <text x="80" y="260" font-family="SF Mono, Consolas, monospace" font-size="22" fill="#8888aa">The most powerful filesystem MCP server for AI agents.</text>
+
+  <rect x="80" y="300" width="260" height="1" fill="url(#accent)"/>
+
+  <text x="80" y="345" font-family="SF Mono, Consolas, monospace" font-size="18" fill="#cccccc">&#x25B8; Filesystem</text>
+  <text x="80" y="375" font-family="SF Mono, Consolas, monospace" font-size="14" fill="#666688">Atomic writes, conflict detection, backup history</text>
+
+  <text x="80" y="420" font-family="SF Mono, Consolas, monospace" font-size="18" fill="#cccccc">&#x25B8; Shell &amp; Processes</text>
+  <text x="80" y="450" font-family="SF Mono, Consolas, monospace" font-size="14" fill="#666688">Durable jobs, permission gating, streaming output</text>
+
+  <text x="80" y="495" font-family="SF Mono, Consolas, monospace" font-size="18" fill="#cccccc">&#x25B8; Windows System Tools</text>
+  <text x="80" y="525" font-family="SF Mono, Consolas, monospace" font-size="14" fill="#666688">Registry, processes, services, DLL injection, ETW</text>
+
+  <text x="80" y="570" font-family="SF Mono, Consolas, monospace" font-size="18" fill="#cccccc">&#x25B8; Reverse Engineering</text>
+  <text x="80" y="600" font-family="SF Mono, Consolas, monospace" font-size="14" fill="#666688">Memory read/write/scan, PE analysis, hook detection</text>
+
+  <line x1="640" y1="300" x2="640" y2="600" stroke="#333355" stroke-width="1"/>
+
+  <text x="680" y="345" font-family="SF Mono, Consolas, monospace" font-size="18" fill="#cccccc">&#x25B8; Code Intelligence</text>
+  <text x="680" y="375" font-family="SF Mono, Consolas, monospace" font-size="14" fill="#666688">Full LSP integration, workspace rename, symbols</text>
+
+  <text x="680" y="420" font-family="SF Mono, Consolas, monospace" font-size="18" fill="#cccccc">&#x25B8; Agent Orchestration</text>
+  <text x="680" y="450" font-family="SF Mono, Consolas, monospace" font-size="14" fill="#666688">Task management, todos, multi-agent, project memory</text>
+
+  <text x="680" y="495" font-family="SF Mono, Consolas, monospace" font-size="18" fill="#cccccc">&#x25B8; Browser &amp; Web</text>
+  <text x="680" y="525" font-family="SF Mono, Consolas, monospace" font-size="14" fill="#666688">Playwright, clipboard, downloads, HTTP requests</text>
+
+  <text x="680" y="570" font-family="SF Mono, Consolas, monospace" font-size="18" fill="#cccccc">&#x25B8; Security</text>
+  <text x="680" y="600" font-family="SF Mono, Consolas, monospace" font-size="14" fill="#666688">Permission tiers, path traversal protection, profiles</text>
+
+  <rect x="80" y="620" width="1120" height="1" fill="#333355"/>
+
+  <text x="80" y="635" font-family="SF Mono, Consolas, monospace" font-size="11" fill="#444466">TypeScript / Node.js 22+ / Windows | github.com/artemij5566-hub/freya-mcp-server</text>
+</svg>
