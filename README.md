@@ -2,6 +2,14 @@
   <img src="banner.svg" alt="Freya MCP Server" width="100%">
 </p>
 
+<p align="center">
+  <a href="usecase.png" target="_blank">
+    <img src="usecase.png" alt="Showcase" width="600">
+    <br>
+    <em>Click to view full screenshot</em>
+  </a>
+</p>
+
 # Freya MCP Server
 
 **The most powerful filesystem MCP server out there.** Period.
